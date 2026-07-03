@@ -1,0 +1,11 @@
+node_modules/
+frontend/node_modules/
+__pycache__/
+*.pyc
+frontend/dist/
+frontend/.env
+*.local
+.DS_Store
+dist/
+release/
+out/

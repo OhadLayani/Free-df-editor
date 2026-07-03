@@ -1,0 +1,14 @@
+.sig-canvas-wrap {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fff;
+  cursor: crosshair;
+}
+.sig-canvas { display: block; width: 100%; touch-action: none; }
+.sig-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 4px;
+}

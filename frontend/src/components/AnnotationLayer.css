@@ -1,0 +1,49 @@
+.annotation-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.ann-svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.ann-shape.selectable { cursor: move; }
+.ann-shape.erasable   { cursor: cell; }
+.ann-shape.erasable:hover { opacity: 0.4 !important; }
+
+.resize-handle { cursor: se-resize; }
+
+.text-ann {
+  position: absolute;
+  font-family: 'Segoe UI', sans-serif;
+  font-weight: 500;
+  pointer-events: all;
+  white-space: pre;
+  user-select: none;
+  border-radius: 2px;
+  padding: 1px 2px;
+}
+
+.text-ann.selectable { cursor: move; }
+.text-ann.erasable   { cursor: cell; }
+.text-ann.erasable:hover { opacity: 0.4; }
+.text-ann.selected {
+  outline: 1.5px dashed #4fc3f7;
+  background: rgba(79, 195, 247, 0.08);
+}
+
+.text-input {
+  position: absolute;
+  background: rgba(255,255,255,0.1);
+  border: 1px dashed rgba(255,255,255,0.5);
+  border-radius: 3px;
+  padding: 2px 4px;
+  font-size: 16px;
+  font-family: 'Segoe UI', sans-serif;
+  outline: none;
+  min-width: 120px;
+  color: inherit;
+}

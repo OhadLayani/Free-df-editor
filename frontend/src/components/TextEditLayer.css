@@ -1,0 +1,61 @@
+.text-edit-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+}
+
+.text-item {
+  position: absolute;
+  cursor: text;
+  border-radius: 2px;
+  pointer-events: all;
+  transition: background 0.1s, outline-color 0.1s;
+  outline: 1px solid transparent;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.text-item:hover {
+  background: rgba(79, 195, 247, 0.12);
+  outline-color: rgba(79, 195, 247, 0.5);
+}
+
+.text-item.edited {
+  background: rgba(102, 187, 106, 0.15);
+  outline: 1px solid rgba(102, 187, 106, 0.6);
+}
+
+.text-item.editing {
+  background: rgba(255,255,255,0.08);
+  outline: 1.5px solid #4fc3f7;
+  overflow: visible;
+  z-index: 10;
+}
+
+.text-item-label {
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  color: transparent;  /* invisible — just a hit area over the real PDF text */
+  user-select: none;
+  line-height: 1;
+}
+
+.text-item-input {
+  position: absolute;
+  top: 0;
+  left: 0;
+  min-width: 100%;
+  height: 100%;
+  background: var(--surface);
+  border: none;
+  outline: none;
+  color: var(--text);
+  font-family: inherit;
+  line-height: 1;
+  padding: 0 2px;
+  z-index: 10;
+  white-space: nowrap;
+}
