@@ -31,11 +31,11 @@ jobs:
 
       - name: Install dependencies
         working-directory: frontend
-        run: npm ci
+        run: npm ci --ignore-scripts
 
       - name: Build
         working-directory: frontend
-        run: npm run build
+        run: npm run build:web
 
       - uses: actions/configure-pages@v4
 
