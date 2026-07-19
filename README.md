@@ -1,8 +1,20 @@
 # Free PDF Editor
 
-A fully browser-based PDF editor. No installation, no account, no uploads — everything runs on your machine.
+Edit PDFs directly in your browser or as a desktop app. No account, no uploads — everything stays on your computer.
 
-**Live app:** https://ohadlayani.github.io/Free-df-editor/
+---
+
+## Use it now (no download needed)
+
+**https://ohadlayani.github.io/Free-df-editor/**
+
+Open it in any browser. Works on Windows, Mac, and Linux.
+
+---
+
+## Download the Windows app
+
+Go to the [Releases page](https://github.com/OhadLayani/Free-df-editor/releases/latest) and download the `.exe` file. Double-click to run — no installation wizard.
 
 ---
 
@@ -17,8 +29,8 @@ A fully browser-based PDF editor. No installation, no account, no uploads — ev
 - **Split PDF** — extract a page range into a new file
 - **Reorder / delete / rotate pages** — full page management via the sidebar
 - **Export as images** — render pages to PNG or JPEG (downloaded as ZIP)
-- **Compress PDF** — reduce file size using object stream compression
-- **Resume builder** — multi-step wizard with 5 templates, font and accent colour choices
+- **Compress PDF** — reduce file size, runs entirely in your browser
+- **Resume builder** — multi-step wizard with 5 templates, font and colour choices
 - **Signatures** — draw a signature and stamp it onto a page
 - **Password removal** — unlock password-protected PDFs
 - **Dark / light theme** — toggle in the toolbar, persists across sessions
@@ -26,22 +38,4 @@ A fully browser-based PDF editor. No installation, no account, no uploads — ev
 
 ## Privacy
 
-All processing happens in your browser using [pdf-lib](https://github.com/Hopding/pdf-lib) and [PDF.js](https://mozilla.github.io/pdf.js/). Your files are never uploaded anywhere.
-
-## Run locally
-
-```bash
-cd frontend
-npm install
-npm run dev
-```
-
-Then open http://localhost:5173.
-
-## Tech stack
-
-- React 18 + TypeScript + Vite
-- pdf-lib (PDF generation & editing)
-- pdfjs-dist (PDF rendering)
-- JSZip (image export)
-- Hosted on GitHub Pages via GitHub Actions
+All processing happens locally using [pdf-lib](https://github.com/Hopding/pdf-lib) and [PDF.js](https://mozilla.github.io/pdf.js/). Your files are never uploaded anywhere.
